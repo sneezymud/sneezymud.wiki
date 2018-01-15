@@ -1,4 +1,4 @@
-Sneezymud development wiki. Best used for musing or long-form discussion - any actual documentation should go in the repo.
+Sneezymud development wiki. Best used for musing or long-form discussion - actual documentation should go in the repo, concrete & actionable suggestions should be an enhancement ticket.
 
 Big topics:
 
