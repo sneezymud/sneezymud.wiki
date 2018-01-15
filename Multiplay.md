@@ -4,7 +4,7 @@ Instead of multiplay being some kind of dirty secret, allowed mainly because the
 
 You should be able to summon your alts and control them from your main without having to establish multiple connections to the server. These alts should be marked as subordinate to the main (in who, look, group, etc command output).
 
-# Botting as a Service
+# Pump Up the BAAS: Botting As A Service
 
 Those summoned alts should have AI backing, so you don't have to micromanage every single action. The one that always sticks in my mind as an infrequent but annoying thing that you might not remember to build triggers for, is dropping your weapon.
 
