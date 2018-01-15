@@ -1,0 +1,1 @@
+Gold & gear drop rates balanced against gold sinks and gear damage.
