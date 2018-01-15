@@ -1,0 +1,3 @@
+Ditch the player-owned stores in favor of a global player market and auction house, preferably with a good web interface. This is the only way to achieve adequate price discovery, and listing and transaction fees are an excellent gold sink.
+
+Player market suffices for everyday items, for rare or unique items an auction is a better format. Forcing everyone to use an auction system is idiotic though.
