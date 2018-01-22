@@ -43,7 +43,7 @@ Following these standards, there is no reason why we can’t see equipment dropp
 
 To make this fair and equitable, we’d also have to rewrite many of the items and gear sets currently in the game to fit.
 
-### Armor Requirements
+### Class Armor Requirements
 * Deikhans/Warriors - 60max
 * Cleric/Ranger - 50max
 * Thief/Monk - 40max
@@ -55,4 +55,8 @@ To make this fair and equitable, we’d also have to rewrite many of the items a
   * a level 30 damage weapon comes from a level 40 mob
   * a level 50 damage weapon comes from a level 80 mob
   * level 55 damage weapon is the soft cap at 90+ (RARE)
-  * level 60 damage is considered a legendary weapon; only gained from quests or extreme conditions. 
+  * level 60 damage is considered a legendary weapon; only gained from quests or extreme conditions.
+
+## Wrong-Level Gear
+
+rmsr idea: To prevent lowbies from being easily twinked out with end-game gear, have gear that is "over their level" be gimped until it is actually less effective than an appropriate level.
