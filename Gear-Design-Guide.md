@@ -59,7 +59,7 @@ To make this fair and equitable, we’d also have to rewrite many of the items a
 
 ## Wrong-Level Gear
 
-To prevent lowbies from being easily twinked out with end-game gear:
+To prevent lowbies from being twinked out with end-game gear:
 
 * have gear that is "over their level" be gimped until it is actually less effective than more appropriate gear
 * require a minimum level of some skill (defense?) even to wear an item
