@@ -6,6 +6,7 @@ a list of crap that bugs me
 * there is a *HUGE* amount of redundant boilerplate code in the various cmd handlers and definitions that is begging to be unified
 * unify the editing modes and their data persistence into a TEditor class at desc->editor, including renaming or moving desc->obj and desc->mob
 * pass a pre-parsed argument list to the handlers rather than requiring each to do it ad-hoc
+* queryqueue should run in a background thread (but delay shutdown till done) and also use varargs rather than forcing the caller to escape their own strings
 
 ### littles
 
