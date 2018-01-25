@@ -7,6 +7,7 @@ a list of crap that bugs me
 * unify the editing modes and their data persistence into a TEditor class at desc->editor, including renaming or moving desc->obj and desc->mob
 * pass a pre-parsed argument list to the handlers rather than requiring each to do it ad-hoc
 * queryqueue should run in a background thread (but delay shutdown till done) and also use varargs rather than forcing the caller to escape their own strings
+* use gcc's one-func-per-section object file mode, so that it tells us about all the funcs and methods that don't get linked and thus are globally unused.
 
 ### littles
 
