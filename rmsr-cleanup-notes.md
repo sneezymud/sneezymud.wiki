@@ -1,13 +1,19 @@
-a list of crap that bugged me a little
+a list of crap that bugs me
 
+### bigs
+
+* make the act() zoo more readable
+* there is a *HUGE* amount of redundant boilerplate code in the various cmd handlers and definitions that is begging to be unified
+* unify the editing modes and their data persistence into a TEditor class at desc->editor, including renaming or moving desc->obj and desc->mob
+
+### littles
+
+* instead of having separate ansi and uncolored login screens, just strip the ansi seqs out for non-ansi terminals
 * convert all descriptor char strings to sstring
-* rename desc->mob desc->obj holyshit
 * affectedData.be rename & maybe type change, since various code casts all kindsa random shit into that var - maybe a union?
 * random inappropriate perror usage
 * remove obsolete PLR_ and CON_ enums
 * de-obfsucate PLR_XXX and CON_XXX enums
-* unify the editing modes and their data persistence into a TEditor class at desc->editor
-* nuke getnamenoc sinc e nobody has colored names that I know of
+* nuke getnamenoc since nobody has colored short names that I know of
 * rip various one-use postmaster funcs off TBeing
 * convert ignorelist to hash table
-* make the act() zoo more readable
