@@ -9,8 +9,7 @@ Before running any of these queries, you must replace the string `XXX` with your
 * `(vnum < 10000 and vnum > 9989)` -- by allocated range, say 9900 to 9999
 * `vnum in (select vnum from immortal.obj where action_flag & (4 | 16))` -- by has been edited
 * `vnum in (select vnum from immortal.obj where owner = 'aion')` -- by your immortal name
-* `vnum in (select vnum from immortal.obj where action_flag & (4 | 16) and owner = 'aion')` -- combo
-* `
+* `vnum in (select vnum from immortal.obj where action_flag & (4 | 16) and owner = 'aion')`
 
 ## Moving objects from immortal to sneezy
 
