@@ -10,7 +10,9 @@ Before running any of these queries, you must replace the string `XXX` with your
 * `vnum in (select vnum from immortal.obj where action_flag & (4 | 16) and owner = 'aion')` -- combo
 * `
 
-### Moving objects from immortal to sneezy
+## Moving objects from immortal to sneezy
+
+This query is careful to strip ACT_PROTOTYPE and ACT_STRUNG from action_flag.
 
 ```
 BEGIN;
