@@ -1,4 +1,4 @@
-Since the lowtools seem to be very simple-minded wrappers around a few sql queries, here are some sql statements that should replace them.
+Since the lowtools seem to be very simple-minded wrappers around a few sql queries, here are some sql statements that should replace them. **NOTE**: These statements are MySQL-specific and will not work on other databases.
 
 ## Picking a WHERE clause
 
