@@ -20,7 +20,7 @@ BEGIN;
 INSERT INTO sneezy.obj ( vnum, name, short_desc, long_desc, action_desc, type, action_flag, wear_flag, val0, val1, val2, val3, weight, price, can_be_seen, spec_proc, max_exist, max_struct, cur_struct, decay, volume, material )
 SELECT vnum, name, short_desc, long_desc, action_desc, type, action_flag & (~(4 | 16)), wear_flag, val0, val1, val2, val3, weight, price, can_be_seen, spec_proc, max_exist, max_struct, cur_struct, decay, volume, material
 FROM immortal.obj i WHERE
-  vnum < 100
+  XXX
 ON DUPLICATE KEY UPDATE vnum = i.vnum, name = i.name, short_desc = i.short_desc, long_desc = i.long_desc, action_desc = i.action_desc, type = i.type, action_flag = i.action_flag & (~(4 | 16)), wear_flag = i.wear_flag, val0 = i.val0, val1 = i.val1, val2 = i.val2, val3 = i.val3, weight = i.weight, price = i.price, can_be_seen = i.can_be_seen, spec_proc = i.spec_proc, max_exist = i.max_exist, max_struct = i.max_struct, cur_struct = i.cur_struct, decay = i.decay, volume = i.volume, material = i.material;
 
 -- objaffect and objextra have no indexes, so we can't use ON DUPLICATE KEY
@@ -28,25 +28,25 @@ ON DUPLICATE KEY UPDATE vnum = i.vnum, name = i.name, short_desc = i.short_desc,
 -- we can fix this by adding proper indexes to these extra tables
 
 DELETE FROM sneezy.objaffect WHERE
-  vnum < 100;
+  XXX;
 
 INSERT INTO sneezy.objaffect ( vnum, type, mod1, mod2 )
 SELECT vnum, type, mod1, mod2
 FROM immortal.objaffect i WHERE
-  vnum < 100;
+  XXX;
 
 DELETE FROM sneezy.objextra WHERE
-  vnum < 100;
+  XXX;
 
 INSERT INTO sneezy.objextra ( vnum, name, description )
 SELECT vnum, name, description
 FROM immortal.objextra i
 WHERE
-  vnum < 100;
+  XXX;
 
--- clear the action_flags now that the objects have been migrated
+-- clear action_flag now that the objects have been migrated
 UPDATE immortal.obj SET action_flag = action_flag & (!(4 | 16)) WHERE
-  vnum < 100;
+  XXX;
 
 COMMIT;
 ```
