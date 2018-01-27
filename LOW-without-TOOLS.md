@@ -19,7 +19,7 @@ This query is careful to strip ACT_PROTOTYPE and ACT_STRUNG from action_flag.
 BEGIN;
 
 INSERT INTO sneezy.obj
-     ( vnum, name, short_desc, long_desc, action_desc, type, action_flag, wear_flag, val0, val1, val2, val3, weight, price, can_be_seen, spec_proc, max_exist, max_struct, cur_struct, decay, volume, material )
+     ( vnum, name, short_desc, long_desc, action_desc, type, action_flag,               wear_flag, val0, val1, val2, val3, weight, price, can_be_seen, spec_proc, max_exist, max_struct, cur_struct, decay, volume, material )
 SELECT vnum, name, short_desc, long_desc, action_desc, type, action_flag & (~(4 | 16)), wear_flag, val0, val1, val2, val3, weight, price, can_be_seen, spec_proc, max_exist, max_struct, cur_struct, decay, volume, material
 FROM immortal.obj i WHERE
   XXX
