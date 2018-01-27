@@ -18,7 +18,8 @@ This query is careful to strip ACT_PROTOTYPE and ACT_STRUNG from action_flag.
 ```
 BEGIN;
 
-INSERT INTO sneezy.obj ( vnum, name, short_desc, long_desc, action_desc, type, action_flag, wear_flag, val0, val1, val2, val3, weight, price, can_be_seen, spec_proc, max_exist, max_struct, cur_struct, decay, volume, material )
+INSERT INTO sneezy.obj
+     ( vnum, name, short_desc, long_desc, action_desc, type, action_flag, wear_flag, val0, val1, val2, val3, weight, price, can_be_seen, spec_proc, max_exist, max_struct, cur_struct, decay, volume, material )
 SELECT vnum, name, short_desc, long_desc, action_desc, type, action_flag & (~(4 | 16)), wear_flag, val0, val1, val2, val3, weight, price, can_be_seen, spec_proc, max_exist, max_struct, cur_struct, decay, volume, material
 FROM immortal.obj i WHERE
   XXX
@@ -31,7 +32,8 @@ ON DUPLICATE KEY UPDATE vnum = i.vnum, name = i.name, short_desc = i.short_desc,
 DELETE FROM sneezy.objaffect WHERE
   XXX;
 
-INSERT INTO sneezy.objaffect ( vnum, type, mod1, mod2 )
+INSERT INTO sneezy.objaffect
+     ( vnum, type, mod1, mod2 )
 SELECT vnum, type, mod1, mod2
 FROM immortal.objaffect i WHERE
   XXX;
@@ -39,7 +41,8 @@ FROM immortal.objaffect i WHERE
 DELETE FROM sneezy.objextra WHERE
   XXX;
 
-INSERT INTO sneezy.objextra ( vnum, name, description )
+INSERT INTO sneezy.objextra
+     ( vnum, name, description )
 SELECT vnum, name, description
 FROM immortal.objextra i
 WHERE
