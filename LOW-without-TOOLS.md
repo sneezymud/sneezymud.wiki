@@ -2,7 +2,7 @@ Since the lowtools seem to be very simple-minded wrappers around a few sql queri
 
 ## Picking a WHERE clause
 
-Before running any of these queries, you must replace the string `XXX` with your where clause. Here are some useful where clauses. Use `vnum in (select...)` so that the where clause works generically against any of the appropriate tables.
+Before running any of these queries, you must replace the string `XXX` with your where clause. Here are some useful where clauses. We use `vnum in (select...)` so that the where clause works generically against any of the appropriate tables.
 
 * `(vnum < 10000 and vnum > 9989)` -- by allocated range, say 9900 to 9999
 * `vnum in (select vnum from immortal.obj where action_flag & (4 | 16))` -- by has been edited
