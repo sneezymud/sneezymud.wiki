@@ -11,6 +11,7 @@ a list of crap that bugs me
 
 ### littles
 
+* IS_SET_DELETE(rc, DELETE_XXX) **IS LITERALLY** (rc == DELETE_XXX) only with extra pointless template bullshit
 * instead of having separate ansi and uncolored login screens, just strip the ansi seqs out for non-ansi terminals
 * convert all descriptor char strings to sstring
 * affectedData.be rename & maybe type change, since various code casts all kindsa random shit into that var - maybe a union?
