@@ -20,3 +20,4 @@ a list of crap that bugs me
 * nuke getnamenoc since nobody has colored short names that I know of
 * rip various one-use postmaster funcs off TBeing
 * convert ignorelist to hash table
+* bridges should be in a "raised" not "closed" state
