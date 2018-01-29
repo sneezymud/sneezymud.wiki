@@ -1,4 +1,4 @@
-a list of crap that bugs me
+a list of crap that bugs me and needs to be done
 
 ### bigs
 
@@ -7,7 +7,7 @@ a list of crap that bugs me
 * unify the editing modes and their data persistence into a TEditor class at desc->editor, including renaming or moving desc->obj and desc->mob
 * pass a pre-parsed argument list to the handlers rather than requiring each to do it ad-hoc
 * queryqueue should run in a background thread (but delay shutdown till done) and also use varargs rather than forcing the caller to escape their own strings
-* use gcc's one-func-per-section object file mode, so that it tells us about all the funcs and methods that don't get linked and thus are globally unused.
+* affect code is in desperate need of a refactor & abstractionization
 
 ### littles
 
@@ -22,3 +22,13 @@ a list of crap that bugs me
 * rip various one-use postmaster funcs off TBeing
 * convert ignorelist to hash table
 * bridges should be in a "raised" not "closed" state
+* land quail is a redundant mob name
+* water pools should not appear in rooms with water floors
+* ITEM_ATTACHED things should not get rusty when it rains
+
+### codesniff
+
+* use gcc's one-func-per-section object file mode, so that it tells us about all the funcs and methods that don't get linked and thus are globally unused.
+* clang-scan
+* coverity
+* pvs studio
