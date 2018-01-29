@@ -1,6 +1,6 @@
 ### types
 
-There are weird corner cases when `actor == victim` for these flags, from someone's attempt to wear the pants of fancy
+There are weird corner cases when `actor == victim` for these flags & the format codes, from someone's attempt to wear the pants of fancy
 
     TO_CHAR     - only viewer is actor
     TO_VICT     - only viewer is victim
@@ -20,7 +20,7 @@ There are weird corner cases when `actor == victim` for these flags, from someon
         char *    color   - color code for the whole action
         int       tslevel - only display to viewers of this level or above
 
-### formats
+### format codes
 
     n   actor's full name if visible else "someone" if TBeing else "something"
 
