@@ -1,0 +1,76 @@
+### types
+
+Note that with $N this stuff gets complicated.
+
+    TO_CHAR     - viewer is only actor
+    TO_VICT     - viewer is only victim
+    TO_ROOM     - viewer is everyone but actor
+    TO_NOTVICT  - viewer is everyone but actor or victim
+
+### args
+
+        sstring   str     - the string to print, required
+          bool    hide    - whether to require that the viewer can see the actor
+        TThing    actor   - entity initiating the action (nullable)
+          TThing  obj     - object the action is related to (nullable)
+        TThing    vict    - entity receiving the action (nullable)
+    actToParmT    type    - who will view the action
+        char *    color   - color code for the whole action
+        int       tslevel - only display to viewers of this level or above
+
+### formats
+
+    n   actor's full name if visible else "someone" if TBeing else "something"
+
+    P
+    N   victim's full name if visible else "someone" if TBeing else "something"
+        TO_CHAR and actor == victim:
+            "$N" -> "you" if at start of format string, else "yourself"
+            "$N's" -> "your"
+            "$N is" -> "you are"
+        TO_NOTVICT and actor == victim
+            "$N's " -> "(him/her/it)self"
+            "$N" -> "his/hers/its"
+
+    g   Name of ground in actor's room
+    G   Name of ground in victim's room
+
+    d   Name of actor's deity, first person if receiver is actor, else second/third person
+    D   Name of victim's deity, first person if receiver is victim, else second/third person
+
+    q   "are" if obj is plural else "is"
+
+    Q   "s" if obj is plural else ""
+
+    r   "are" if actor is plural else "is"
+
+    R   "s" if actor is plural else ""
+
+    m   actor's "him/her/it" if visible else "someone"
+
+    M   "yourself" if TO_CHAR and actor == victim else
+        victim's "him/her/it" if visible "someone"
+
+    s   actor's "his/hers/its" if visible else "their"
+
+    S   victim's "his/her/its" if visible else "their"
+
+    e   actor's "he/she/it" if visible else "it"
+
+    E   victim's "he/she/it" if visible else "it"
+
+    o   object's first name if visible else "someone" if TBeing else "something"
+
+    O   victim's first name if visible else "someone" if TBeing else "something"
+
+    p   object's name if visible else "someone" if TBeing else "something",
+        capitalized if at the start of the string
+        olorized with COLOR_MOBS if TBeing else COLOR_OBJECTS
+
+    a   object's "a/an"
+
+    A   object's "A/An"
+
+    T   victim ptr cast to const char*
+
+    F   first name of (victim ptr cast to const char*)
