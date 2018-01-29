@@ -2,12 +2,14 @@
 
 There are weird corner cases when `actor == victim` for these flags, from someone's attempt to wear the pants of fancy
 
-    TO_CHAR     - viewer is only actor
-    TO_VICT     - viewer is only victim
-    TO_ROOM     - viewer is everyone but actor
-    TO_NOTVICT  - viewer is everyone but actor or victim
+    TO_CHAR     - only viewer is actor
+    TO_VICT     - only viewer is victim
+    TO_ROOM     - viewers are everyone but actor
+    TO_NOTVICT  - viewers are everyone but actor or victim
 
 ### args
+
+`actor` is required, but `obj` or `vict` may be `nullptr`. `act` is happy to accept a `TObj` as actor, e.g. a weapon emitting flavor text.
 
         sstring   str     - the string to print, required
           bool    hide    - whether to require that the viewer can see the actor
