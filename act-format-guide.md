@@ -9,7 +9,7 @@ There are weird corner cases when `actor == victim` for these flags, from someon
 
 ### args
 
-`actor` is required, but `obj` or `vict` may be `nullptr`. `act` is happy to accept a `TObj` as actor, e.g. a weapon emitting flavor text.
+`actor` is required, but `obj` or `vict` may be `nullptr`. The code is happy to accept a `TObj` as actor, e.g. a weapon emitting flavor text.
 
         sstring   str     - the string to print, required
           bool    hide    - whether to require that the viewer can see the actor
