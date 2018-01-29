@@ -1,6 +1,6 @@
 ### types
 
-Note that with $N this stuff gets complicated.
+There are corner cases where actor == victim for these flags
 
     TO_CHAR     - viewer is only actor
     TO_VICT     - viewer is only victim
@@ -69,8 +69,8 @@ Note that with $N this stuff gets complicated.
 
     a   object's "a/an"
 
-    A   object's "A/An"
+    A   victim's "a/an"
 
-    T   victim ptr cast to const char*
+    T   victim ptr as string via cast to const char*
 
-    F   first name of (victim ptr cast to const char*)
+    F   first name of (victim ptr as string via cast to const char*)
