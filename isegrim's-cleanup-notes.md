@@ -8,10 +8,12 @@ a list of crap that bugs me and needs to be done
 * pass a pre-parsed argument list to the handlers rather than requiring each to do it ad-hoc
 * queryqueue should run in a background thread (but delay shutdown till done) and also use varargs rather than forcing the caller to escape their own strings
 * affect code is in desperate need of a refactor & abstractionization
+* there are separate codepaths for picking container and door locks, unify them
 
 ### littles
 
-* `IS_SET_DELETE(rc, DELETE_XXX)` is exactly the same as `(rc == DELETE_XXX)` only with some pointless template bullshit on top and lots of extra typing
+* ensure that mob resistance against plus-weapons properly ordered - a mob should have a higher resistance against +0 than +1 which is higher than +2 etc
+* the IS_SET etc macros are badly and randomly named, in particular IS_SET_ONLY and IS_SET_DELETE are used equivalently, the former has NO uses in a non-DELETE context. Add a suite of IS_SET_DELETE_xxx for the various DELETE flags so the eye travels less far
 * instead of having separate ansi and uncolored login screens, just strip the ansi seqs out for non-ansi terminals
 * convert all descriptor char strings to sstring
 * affectedData.be rename & maybe type change, since various code casts all kindsa random shit into that var - maybe a union?
