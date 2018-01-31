@@ -14,6 +14,7 @@ a list of crap that bugs me and needs to be done
 
 ### littles
 
+* remove obsolete ::pracsFixed and accompanying toggle
 * ensure that mob resistance against plus-weapons properly ordered - a mob should have a higher resistance against +0 than +1 which is higher than +2 etc
 * the IS_SET etc macros are badly and randomly named, in particular IS_SET_ONLY and IS_SET_DELETE are used equivalently, the former has NO uses in a non-DELETE context. Add a suite of IS_SET_DELETE_xxx for the various DELETE flags so the eye travels less far. IS_SET_ALL ? IS_SET_EXACT ?
 * instead of having separate ansi and uncolored login screens, just strip the ansi seqs out for non-ansi terminals
