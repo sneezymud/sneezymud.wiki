@@ -10,6 +10,7 @@ a list of crap that bugs me and needs to be done
 * refactor spell "affect"s into a container effect/status class that can carry multiple affects, rather than the current implicit "add some more and hope they merged" method
 * explicitly make door exits portals and thus a first-class TThing
 * unify lockables code (container, door exit, portal) into a mixin
+* eating raw meat should occasionally give you disease unless you cook it
 
 ### littles
 
