@@ -7,8 +7,9 @@ a list of crap that bugs me and needs to be done
 * unify the editing modes and their data persistence into a TEditor class at desc->editor, including renaming or moving desc->obj and desc->mob
 * pass a pre-parsed argument list to the handlers rather than requiring each to do it ad-hoc
 * queryqueue should run in a background thread (but delay shutdown till done) and also use varargs rather than forcing the caller to escape their own strings
-* affect code is in desperate need of a refactor & abstractionization
-* there are separate codepaths for picking container and door locks, unify them
+* refactor spell "affect"s into a container effect/status class that can carry multiple affects, rather than the current implicit "add some more and hope they merged" method
+* explicitly make door exits portals and thus a first-class TThing
+* unify lockables code (container, door exit, portal) into a mixin
 
 ### littles
 
