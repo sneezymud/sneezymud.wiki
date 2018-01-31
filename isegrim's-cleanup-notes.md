@@ -28,6 +28,7 @@ a list of crap that bugs me and needs to be done
 * land quail is a redundant mob name
 * water pools should not appear in rooms with water floors
 * ITEM_ATTACHED things should not get rusty when it rains
+* abort cmd is a badly-implemented stop equivalent, junk CMD_ABORT
 
 ### codesniff
 
