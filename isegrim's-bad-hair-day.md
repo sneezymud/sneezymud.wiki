@@ -2,6 +2,7 @@ a list of crap that bugs me and needs to be done
 
 ### bigs
 
+* what is up with ex_description being a list instead of just another string
 * make the act() zoo more readable
 * there is a *HUGE* amount of redundant boilerplate code in the various cmd handlers and definitions that is begging to be unified, in particular each cmd is defined twice
 * unify the editing modes and their data persistence into a TEditor class at desc->editor, including renaming or moving desc->obj and desc->mob
