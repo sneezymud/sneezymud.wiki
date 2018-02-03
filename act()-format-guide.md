@@ -1,6 +1,6 @@
 ### types
 
-There are weird corner cases when `actor == victim` for these flags & the format codes, from someone's attempt to wear the pants of fancy
+There are weird corner cases when `actor == victim` for these flags & the format codes, from someone's attempt to wear the pants of fanciness.
 
     TO_CHAR     - only viewer is actor
     TO_VICT     - only viewer is victim
