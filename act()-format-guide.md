@@ -51,7 +51,7 @@ There are weird corner cases when `actor == victim` for these flags & the format
     m   actor's "him/her/it" if visible else "someone"
 
     M   "yourself" if TO_CHAR and actor == victim else
-        victim's "him/her/it" if visible "someone"
+        victim's "him/her/it" if visible else "someone"
 
     s   actor's "his/hers/its" if visible else "their"
 
