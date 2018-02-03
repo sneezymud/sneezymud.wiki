@@ -65,9 +65,9 @@ There are weird corner cases when `actor == victim` for these flags & the format
 
     O   victim's first name if visible else "someone" if TBeing else "something"
 
-    p   object's name if visible else "someone" if TBeing else "something",
-        capitalized if at the start of the string
-        olorized with COLOR_MOBS if TBeing else COLOR_OBJECTS
+    p   object's name if visible else "someone" if TBeing else "something"
+        * capitalized if at the start of the string
+        * colorized with COLOR_MOBS if TBeing else COLOR_OBJECTS
 
     a   object's "a/an"
 
