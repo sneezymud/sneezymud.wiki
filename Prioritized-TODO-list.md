@@ -17,7 +17,7 @@
 5. HP Scaling **(Low Priority)**
 <br>--In the old days, HP was gained on level. Now it is completely dependent upon Defense skill hones.
 <br>--Quick fix, split this between the two so that it's roughly half and half of each.
-<br>--Ideally, it would be nifty to have this be more tuned like a D&D system. IE: Mages gain 4hp per level, thief/monk gain 6hp, warrior/deik gain 8hp... and the rest of their total comes out of honing defense.
+<br>--Ideally, it would be nifty to have this be more tuned like a D&D system. IE: Mages gain 2hp per level, thief/monk gain 3hp, warrior/deik gain 4hp... and the rest of their total comes out of honing defense.
 <br><br>
 6. Make Thieves Great Again **(Low Priority)** >>If you have time for this junk...<<
 <br>--Globally make backstabs/slits significantly easier to land on higher level mobs.
