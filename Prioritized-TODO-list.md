@@ -1,0 +1,1 @@
+1. Commodities seem to accumulate on repop
