@@ -1,4 +1,4 @@
-1. Fix Reboot/Repop Treasures Issue **(High Priority)**
+1. Fix Reboot/Repop Treasures Issue **(Highest Priority)**
 <br>--Commodities seem to accumulate on repop
 <br>--Correct treasures to return to the reboot counter, currently bugged to follow the zone reset counter.
 <br>--Ideally somehow create a timer that triggers this effect without a reboot, every 48 real hours.
@@ -19,13 +19,14 @@
 <br>--Change the trigger system to create a profile for each new character automatically which loads automatically when they log in with that character. Change the 'default' tab to 'global' which players can choose to select instead of their character name tab, rather than the other way around. Bookmark if there is no cleaner way.
 <br>--Possibly add Hitpoints/Moves/Hunger/Thirst to a prompt bar. Perhaps a colored bar that scales up and down or simply has a percentage/number value in it. Whatever seems best to you, at your discretion.  
 <br><br>
-6. HP Scaling **(Low Priority)**
+6. HP Scaling **(Medium Priority)**
 <br>--In the old days, HP was gained on level. Now it is completely dependent upon Defense skill hones.
 <br>--Quick fix, split this between the two so that it's roughly half and half of each.
-<br>--Ideally, it would be nifty to have this be more tuned like a D&D system. IE: Mages gain 2hp per level, thief/monk gain 3hp, warrior/deik gain 4hp... and the rest of their total comes out of honing defense.
+<br>--Ideally, it would be nifty to have this be more tuned like a D&D system. IE: Mages/shaman gain 2hp per level, thief/monk/cleric gain 3hp, warrior/deik/ranger gain 4hp... and the rest of their total comes out of honing defense.
 <br><br>
-7. Make Thieves Great Again **(Low Priority)** >>If you have time for this junk...<<
+7. Make Thieves Great Again **(Low Priority)** >>If you have time for this...<<
 <br>--Globally make backstabs/slits significantly easier to land on higher level mobs.
-<br>--Return to the ways of old, where being invisible/completely hidden/sneaky made a backstab/slit practically guaranteed to land.
+<br>--Change/remove code that decreases chance to land skills when the mob is already in combat.
+<br>--Return to the ways of old, where being invisible/completely hidden/sneaky made a backstab/slit practically guaranteed to land if the mob doesn't have ts/di to counter it.
 <br>--Give thieves a skill similar to Voplat for monks, so as to allow them to do damage vs non-magic resistances. Currently they can't use enhanced weapons, because those would glow and make it impossible to land sneaky skills. 
 <br>--Give thieves a skill similar to the mage spell 'Faerie Fire' that reduces armor. Maybe call it 'Expose Weakness'. Set it as a timed debuff that is stackable with FF, though with reduced effect. 
