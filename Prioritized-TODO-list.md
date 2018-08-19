@@ -5,11 +5,6 @@
 <br>--Correct treasures to return to the reboot counter, currently bugged to follow the zone reset counter.
 <br>--Ideally somehow create a timer that triggers this effect without a reboot, every 48 real hours.
 <br><br>
-3. Components **(Medium Priority)**
-<br>--Components used to be objects with an individual cap on charges before they would create a second object. Example, you may have 10 cheetah paws which all have 7 charges each. Today they merge infinitely into one cheetah paw object.  
-<br>--Desired fix: Globally set all components to have a cap of 100 charges when merging before creating a second object of the same type.
-<br>--Change the protocol for 'sell all.comp' at shops to sell one OBJECT of each component type in player inventory rather than one CHARGE of each component type in inventory.
-<br><br>
 4. Builder Interface **(Medium Priority)**
 <br>-- A clean up for the editing tools. Neatly stack interface in web client so that putty and other clients become unnecessary for building. 
 <br><br> 
