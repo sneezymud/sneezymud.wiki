@@ -54,8 +54,9 @@ To make this fair and equitable, we’d also have to rewrite many of the items a
 * Post-20 cut this value in half moving forward:
   * a level 30 damage weapon comes from a level 40 mob
   * a level 50 damage weapon comes from a level 80 mob
-  * level 55 damage weapon is the soft cap at 90+ (RARE)
-  * level 60 damage is considered a legendary weapon; only gained from quests or extreme conditions.
+* Post lvl 50 dmg scale slowly upward from 51-55 across the maximum mobile level.
+  * level 55 damage weapon is the soft cap at 120+ (RARE)
+  * level 60 damage is considered a legendary weapon; only gained from quests or extreme and unique conditions.
 
 ## Wrong-Level Gear
 
