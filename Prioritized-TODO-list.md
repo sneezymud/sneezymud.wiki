@@ -6,7 +6,7 @@ The bug that caused Ammanas' long description to affect everyone also caused eve
 <br><br>
 
 3. **Web Client** _(Medium Priority)_
-br>--Add Hitpoints/Moves/Hunger/Thirst to a prompt bar. Perhaps a colored bar that scales up and down or simply has a percentage/number value in it.
+<br>--Add Hitpoints/Moves/Hunger/Thirst to a prompt bar. Perhaps a colored bar that scales up and down or simply has a percentage/number value in it.
 <br><br>
 4. **HP Scaling** _(Medium Priority)_
 <br>--In the old days, HP was gained on level. Now it is completely dependent upon Defense skill hones. This is bad.
