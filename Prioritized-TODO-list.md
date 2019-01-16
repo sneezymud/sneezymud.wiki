@@ -1,25 +1,27 @@
-1. Link-dead CRASH BUG **(Highest Priority)**
+
+
+
+
+1.
+1. **BLACK MARKET COMPONENTS** _(Medium Priority)_
+<br>--Add/change shop near 1st thief trainer in GH southern market. Start a black market. Beginning with a comp shop that never runs out of any component. However the cost is 10x the normal price.
 <br><br>
 
-2. Builder Interface **(Medium Priority)**
-<br>-- A clean up for the editing tools. Neatly stack interface in web client so that putty and other clients become unnecessary for building. 
-<br><br> 
-3. Timeout 4 Minutes **(Medium Priority)**
-<br>--Ensure there is either an automatic solution or an option to keep connection alive via web client.
-<br>--currently works fine for me in web client, but others have mentioned a problem. Already discussed putty, but hopefully a revised builder interface will make this a null issue.
+2. **Web Client** _(Medium Priority)_
+br>--Add Hitpoints/Moves/Hunger/Thirst to a prompt bar. Perhaps a colored bar that scales up and down or simply has a percentage/number value in it.
 <br><br>
-4. Web Client **(Medium Priority)**
-<br>--Change the trigger system to create a profile for each new character automatically which loads automatically when they log in with that character. Change the 'default' tab to 'global' which players can choose to select instead of their character name tab, rather than the other way around. Bookmark if there is no cleaner way.
-<br>--Possibly add Hitpoints/Moves/Hunger/Thirst to a prompt bar. Perhaps a colored bar that scales up and down or simply has a percentage/number value in it. Whatever seems best to you, at your discretion.  
-<br><br>
-5. HP Scaling **(Medium Priority)**
-<br>--In the old days, HP was gained on level. Now it is completely dependent upon Defense skill hones.
-<br>--Quick fix, split this between the two so that it's roughly half and half of each.
+3. **HP Scaling** _(Medium Priority)_
+<br>--In the old days, HP was gained on level. Now it is completely dependent upon Defense skill hones. This is bad.
+<br>--Quick fix, split this between the two so that it's roughly half and half gained from each.
 <br>--Ideally, it would be nifty to have this be more tuned like a D&D system. IE: Mages/shaman gain 2hp per level, thief/monk/cleric gain 3hp, warrior/deik/ranger gain 4hp... and the rest of their total comes out of honing defense.
 <br><br>
-6. Make Thieves Great Again **(Low Priority)** >>If you have time for this...<<
-<br>--Globally make backstabs/slits significantly easier to land on higher level mobs.
-<br>--Change/remove code that decreases chance to land skills when the mob is already in combat.
+4. **Make Thieves Great Again** _(Low Priority)_ >>If you are bored one day<<
+<br>--Globally make backstabs/slits significantly easier to land on higher level mobs. (20%?)
+<br>--Change/remove code that dramatically decreases chance to land skills when the mob is already in combat.
 <br>--Return to the ways of old, where being invisible/completely hidden/sneaky made a backstab/slit practically guaranteed to land if the mob doesn't have ts/di to counter it.
-<br>--Give thieves a skill similar to Voplat for monks, so as to allow them to do damage vs non-magic resistances. Currently they can't use enhanced weapons, because those would glow and make it impossible to land sneaky skills. 
-<br>--Give thieves a skill similar to the mage spell 'Faerie Fire' that reduces armor. Maybe call it 'Expose Weakness'. Set it as a timed debuff that is stackable with FF, though with reduced effect. 
+<br>
+<br>--Give thieves a new Discipline. Arcane Trickery? Something.
+<br>New skils include: 
+<br>A) Magic Penetration; Similar to Monks Voplat, so as to allow them to do some damage vs non-magic resistances. Maybe a debuff to reduce the target's magic immunity temporarily? On a cooldown slightly longer than the effect of the spell. Currently they can't use enhanced weapons, because those would glow and make it impossible to land sneaky skills. 
+<br>B) Expose Weakness; similar to the mage spell 'Faerie Fire' that reduces armor. A timed debuff that is stackable with FF, though with reduced effect. (66%?) And is not stackable with magic penetration. Overwriting debuff.
+<br>C) Whatever else might make sense for the disc.
