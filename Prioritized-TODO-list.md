@@ -1,21 +1,19 @@
-
-
-
-
-1.
-1. **BLACK MARKET COMPONENTS** _(Medium Priority)_
+1. **Player Long Desc** _(HIGH Priority)_
+The bug that caused Ammanas' long description to affect everyone also caused everyone to go to the immortal default. Need to fix the bug or rollback the long descrip change. Player names are supposed to be in cyan and should have differing long descrips based on position.
+<br><br>
+2. **BLACK MARKET COMPONENTS** _(Medium Priority)_
 <br>--Add/change shop near 1st thief trainer in GH southern market. Start a black market. Beginning with a comp shop that never runs out of any component. However the cost is 10x the normal price.
 <br><br>
 
-2. **Web Client** _(Medium Priority)_
+3. **Web Client** _(Medium Priority)_
 br>--Add Hitpoints/Moves/Hunger/Thirst to a prompt bar. Perhaps a colored bar that scales up and down or simply has a percentage/number value in it.
 <br><br>
-3. **HP Scaling** _(Medium Priority)_
+4. **HP Scaling** _(Medium Priority)_
 <br>--In the old days, HP was gained on level. Now it is completely dependent upon Defense skill hones. This is bad.
 <br>--Quick fix, split this between the two so that it's roughly half and half gained from each.
 <br>--Ideally, it would be nifty to have this be more tuned like a D&D system. IE: Mages/shaman gain 2hp per level, thief/monk/cleric gain 3hp, warrior/deik/ranger gain 4hp... and the rest of their total comes out of honing defense.
 <br><br>
-4. **Make Thieves Great Again** _(Low Priority)_ >>If you are bored one day<<
+5. **Make Thieves Great Again** _(Low Priority)_ >>If you are bored one day<<
 <br>--Globally make backstabs/slits significantly easier to land on higher level mobs. (20%?)
 <br>--Change/remove code that dramatically decreases chance to land skills when the mob is already in combat.
 <br>--Return to the ways of old, where being invisible/completely hidden/sneaky made a backstab/slit practically guaranteed to land if the mob doesn't have ts/di to counter it.
