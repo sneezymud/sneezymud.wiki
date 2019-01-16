@@ -14,11 +14,11 @@
 <br>--Ideally, it would be nifty to have this be more tuned like a D&D system. IE: Mages/shaman gain 2hp per level, thief/monk/cleric gain 3hp, warrior/deik/ranger gain 4hp... and the rest of their total comes out of honing defense.
 <br><br>
 5. **Make Thieves Great Again** _(Low Priority)_ >>If you are bored one day<<
-<br>--Globally make backstabs/slits significantly easier to land on higher level mobs. (20%?)
-<br>--Change/remove code that dramatically decreases chance to land skills when the mob is already in combat.
-<br>--Return to the ways of old, where being invisible/completely hidden/sneaky made a backstab/slit practically guaranteed to land if the mob doesn't have ts/di to counter it.
+<br>--Change/remove code that dramatically decreases chance to land backstabs/slits when the mob is already in combat. If anything, the mob should be distracted by the other combatants. 
+<br>Change code to allow backstabs to land with a much higher chance of success on virtually any level mob. Add a 30sec debuff to mobs where they return a message that they are eyeing the thief warily if they try again too soon. This will allow thieves to land more skills, but have to manage a cooldown. 
+<br>--Return to the ways of old, where being invisible/completely hidden/sneaky made a backstab/slit/cudgel practically guaranteed to land if the mob doesn't have ts/di to counter it.
 <br><br>--Give thieves a new Discipline. Arcane Trickery? Something.
-<br>New skils include: 
-<br>A) Magic Penetration; Similar to Monks Voplat, so as to allow them to do some damage vs non-magic resistances. Maybe a debuff to reduce the target's magic immunity temporarily? On a cooldown slightly longer than the effect of the spell. Currently they can't use enhanced weapons, because those would glow and make it impossible to land sneaky skills. 
+<br>New skills include: 
+<br>A) Magic Penetration; Similar to Monks Voplat, so as to allow them to do some damage vs non-magic resistances. Maybe a debuff to reduce the target's magic immunity temporarily? On a cooldown slightly longer than the effect of the spell. Perhaps for 15 seconds every 30 seconds. Currently they can't use enhanced weapons, because those would glow and make it impossible to land sneaky skills. They need something.
 <br><br>B) Expose Weakness; similar to the mage spell 'Faerie Fire' that reduces armor. A timed debuff that is stackable with FF, though with reduced effect. (66%?) And is not stackable with magic penetration. Overwriting debuff.
-<br><br>C) Whatever else might make sense for the disc.
+<br><br>C) Dirty Tricks; A skill that would allow a thief to interrupt a casters spell, on a 30sec cooldown.
