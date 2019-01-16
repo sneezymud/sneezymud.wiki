@@ -1,5 +1,5 @@
 1. **Player Long Desc** _(HIGH Priority)_
-The bug that caused Ammanas' long description to affect everyone also caused everyone to go to the immortal default. Need to fix the bug or rollback the long descrip change. Player names are supposed to be in cyan and should have differing long descrips based on position.
+<br>The bug that caused Ammanas' long description to affect everyone also caused everyone to go to the immortal default. Need to fix the bug or rollback the long descrip change. Player names are supposed to be in cyan and should have differing long descrips based on position.
 <br><br>
 2. **BLACK MARKET COMPONENTS** _(Medium Priority)_
 <br>--Add/change shop near 1st thief trainer in GH southern market. Start a black market. Beginning with a comp shop that never runs out of any component. However the cost is 10x the normal price.
