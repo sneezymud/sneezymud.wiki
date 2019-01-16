@@ -20,5 +20,5 @@ br>--Add Hitpoints/Moves/Hunger/Thirst to a prompt bar. Perhaps a colored bar th
 <br><br>--Give thieves a new Discipline. Arcane Trickery? Something.
 <br>New skils include: 
 <br>A) Magic Penetration; Similar to Monks Voplat, so as to allow them to do some damage vs non-magic resistances. Maybe a debuff to reduce the target's magic immunity temporarily? On a cooldown slightly longer than the effect of the spell. Currently they can't use enhanced weapons, because those would glow and make it impossible to land sneaky skills. 
-<br>B) Expose Weakness; similar to the mage spell 'Faerie Fire' that reduces armor. A timed debuff that is stackable with FF, though with reduced effect. (66%?) And is not stackable with magic penetration. Overwriting debuff.
-<br>C) Whatever else might make sense for the disc.
+<br><br>B) Expose Weakness; similar to the mage spell 'Faerie Fire' that reduces armor. A timed debuff that is stackable with FF, though with reduced effect. (66%?) And is not stackable with magic penetration. Overwriting debuff.
+<br><br>C) Whatever else might make sense for the disc.
