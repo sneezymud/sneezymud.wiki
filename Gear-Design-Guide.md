@@ -1,4 +1,4 @@
-All new gear going into the game needs to follow these guidelines. Old gear needs to be rewritten to conform.
+All new gear going into the game needs to follow these guidelines.
 
 Equipment can only have ONE of EACH type. 
 
