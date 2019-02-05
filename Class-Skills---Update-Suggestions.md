@@ -12,3 +12,32 @@ Aion 1) **Make Thieves Great Again**
 
 
 <br><br>
+## Current Thief Advanced Discs
+
+* Fighting Skills
+  * dodge
+  * garrotte
+  * dual wield
+* Murder
+  * slit
+* Looting Skills
+  * counter steal
+  * plant
+* Poisons
+  * poison weapon
+* Stealth
+  * disguise
+  * concealment
+* Traps
+  * set container trap
+  * set arrow trap
+  * set door trap
+  * set mine trap
+  * set grenade trap
+
+
+Fighting seems good
+
+Murder, while only containing slit is a must have for thieves
+
+All the other discs could use some help.
