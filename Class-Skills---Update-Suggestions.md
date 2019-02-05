@@ -1,4 +1,4 @@
-This page is to discuss ideas regarding the balance of current class skills, the addition of new ones, and any related topics. Please add your thoughts and ideas here in an orderly fashion.
+**## This page is to discuss ideas regarding the balance of current class skills, the addition of new ones, and any related topics. Please add your thoughts and ideas here in an orderly fashion.**
 
 Aion 1) **Make Thieves Great Again**
 <br>--Change/remove code that dramatically decreases chance to land backstabs/slits when the mob is already in combat. If anything, the mob should be distracted by the other combatants. 
