@@ -6,21 +6,21 @@ _Donors are recognized with sneezy coins that can be used for in-game rewards!_<
 <br>
 **100 coins:**<br>
 * 1 piece of starter equipment 
-* _(5 stat points -- See the Equipment Guideline document)_
+_(5 stat points -- See the Equipment Guideline document)_
 * A mid-tier weapon/shield - Any Class 
-* _Level 35 damage with a fire, cold, or poison proc._
+_Level 35 damage with a fire, cold, or poison proc._
 * 100 scrolls, 100 potions, or 20 flasks of a spell type 
-* _(pick 1 option and 1 spell type -- no combinations)_
+_(pick 1 option and 1 spell type -- no combinations)_
 * CR (Corpse Retrieval)
-* _One use per corpse. 1 account using 3 characters that all need a CR at the same time would still count as 3 uses._
+_One use per corpse. 1 account using 3 characters that all need a CR at the same time would still count as 3 uses._
 * Weapon Recovery
-* _Within the same reboot, can find dropped weapon/item and recover._
-* _If the weapon/item persists past a reboot and can be reasonably linked to the individual, it can be recovered._
+_Within the same reboot, can find dropped weapon/item and recover._
+_If the weapon/item persists past a reboot and can be reasonably linked to the individual, it can be recovered._
 * 500 charges of a spell component
 * Auto-honing one skill to Superb
 * Race Change
-* _Basic races only (Available to players) IE: Human to Gnome_
-* _This will not change your chosen stats or any other features chosen during creation._
+_Basic races only (Available to players) IE: Human to Gnome_
+_This will not change your chosen stats or any other features chosen during creation._
 * Name Change
 <br><br>
 **500 coins:**<br>
