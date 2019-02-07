@@ -21,7 +21,7 @@ _Donors are recognized with sneezy coins that can be used for in-game rewards!_<
 * Race Change
 <br>_Basic races only (Available to players) IE: Human to Gnome_
 <br>_This will not change your chosen stats or any other features chosen during creation._
-<br>* Name Change
+* Name Change
 <br><br>
 **500 coins:**<br>
 * BOOST - Single class characters can immediately be boosted to level 40. This includes defense/offense and 3 other skill hones of your choice to 75%.
