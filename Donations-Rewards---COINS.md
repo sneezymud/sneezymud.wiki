@@ -37,13 +37,13 @@ More options to be added later. All transactions handled by Aion until web store
 **Apartments:**
 <br>_Still under review for costs._
 <br>
-* Lowlife: 3000 coins + 1500 per additional room (max +1). 
-* Housing in Eastern GH or another city.
+* Basic: 3000 coins + 1500 per additional room (max +1). 
+<br>_Housing in Eastern GH or another city._<br>
 * Luxury: 5000 coins +3000 per additional room (max +3). 
-* Elegant housing in the main GH area for the nobility.
+<br>_Elegant housing in the main GH area for the nobility._<br>
 * Legendary: 10000 coins +5000 per additional room (Unlimited).
-* The gods themselves have shown you particular favor and will fashion a special home for you in a far away place all of your own. From a traveling wizards tower to a secret evil moon base, the only limit is your own imagination. 
-* Comes with two-way portals for easy access, a servant, a permanent large container, 2 repair stations, and up to 2 extravagant thematic items per room. (Fountains filled with champagne, light fixtures that turn into disco balls, etc).
+<br>_The gods themselves have shown you particular favor and will fashion a special home for you in a far away place all of your own. From a traveling wizards tower to a secret evil moon base, the only limit is your own imagination._<br>
+<br>_Comes with two-way portals for easy access, a servant, a permanent large container, 2 repair stations, and up to 2 extravagant thematic items per room. (Fountains filled with champagne, light fixtures that turn into disco balls, etc)._
 <br><br>
 
 **Addons:**<br>
