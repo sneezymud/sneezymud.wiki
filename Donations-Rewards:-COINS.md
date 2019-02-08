@@ -27,7 +27,7 @@ _Donors are recognized with sneezy coins that can be used for in-game rewards!_<
 * **Boost**
 <br>_Single class characters can immediately be boosted to level 40. This includes defense/offense and 3 other skill hones of your choice to 75%._
 <br>_Dual/Tri Class characters cannot receive this benefit._<br>
-**Custom Item** 
+* **Custom Item**
 <br>_Not a restring. The real deal! Found an item that you love and want it to be even more epic? We can reforge a piece of equipment to have the same stats, but an entirely unique look. Will remove anti-classes, add a proc if applicable, or give it a very slight boost from the original. It will become a permanent part of the game and you can discuss the option of having it load somewhere in the world if desired. _
 <br><br>
 
@@ -50,7 +50,7 @@ More options to be added later. All transactions handled by Aion until web store
 <br>_Comes with two-way portals for easy access, a servant, a permanent large container, 2 repair stations, and up to 2 extravagant thematic items per room. (Fountains filled with champagne, light fixtures that turn into disco balls, etc)._
 <br><br>
 
-**Addons:**<br>
+**Addons:**<br><br>
 **Containers:**<br>
 * Small (Normal Sized Chest): 100
 * Medium (Over Sized Bag): 200
