@@ -58,13 +58,12 @@ More options to be added later. All transactions handled by Aion until web store
 <br><br>
 **Butler:**<br>
 * Basic: 500
-* Advanced: 1000
-<br>
+* Advanced: 1000<br>
 **Thematic Items:**<br>
-Basic: 50<br>
-* Simple items: Desks, chairs, tables, beds, etc.
-Advanced: 100
+* Basic: 50
+* Simple items: Desks, chairs, tables, beds, etc.<br>
+* Advanced: 100
 * High quality items reflecting your wealthy lifestyle.
 **Repair Tools:**<br>
-_Per Type: 100_<br>
+* Per Type: 100
 * Smithy, workbench, etc.
