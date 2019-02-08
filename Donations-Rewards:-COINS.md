@@ -56,8 +56,7 @@ More options to be added later. All transactions handled by Aion until web store
 * Medium (Over Sized Bag): 200
 * Large (Bag Of Holding): 300
 <br><br>
-**Butler:**
-<br>
+**Butler:**<br>
 * Basic: 500
 * Advanced: 1000
 <br>
