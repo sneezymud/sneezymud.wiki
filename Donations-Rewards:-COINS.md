@@ -9,7 +9,7 @@ _Donors are recognized with sneezy coins that can be used for in-game rewards!_<
 <br>_(5 stat points -- See the Equipment Guideline document)_
 * **A mid-tier weapon/shield** - Any Class 
 <br>_Level 35 damage with a fire, cold, or poison proc._
-* **100 scrolls, 100 potions, or 20 flasks of a spell type **
+* **100 scrolls, 100 potions, or 20 flasks of a spell type**
 <br>_(pick 1 option and 1 spell type -- no combinations)_
 * **CR** (Corpse Retrieval)
 <br>_One use per corpse. 1 account using 3 characters that all need a CR at the same time would still count as 3 uses._
