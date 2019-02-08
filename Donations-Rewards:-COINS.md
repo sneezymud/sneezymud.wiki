@@ -5,7 +5,7 @@ _Donors are recognized with sneezy coins that can be used for in-game rewards!_<
 **SNEEZY STORE**
 <br>
 **100 coins:**<br>
-* **1 piece of starter equipment **
+* **1 piece of starter equipment**
 <br>_(5 stat points -- See the Equipment Guideline document)_
 * **A mid-tier weapon/shield** - Any Class 
 <br>_Level 35 damage with a fire, cold, or poison proc._
