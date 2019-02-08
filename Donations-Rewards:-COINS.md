@@ -63,7 +63,7 @@ More options to be added later. All transactions handled by Aion until web store
 * Basic: 50
 * Simple items: Desks, chairs, tables, beds, etc.<br>
 * Advanced: 100
-* High quality items reflecting your wealthy lifestyle.
+* High quality items reflecting your wealthy lifestyle.<br>
 **Repair Tools:**<br>
 * Per Type: 100
 * Smithy, workbench, etc.
