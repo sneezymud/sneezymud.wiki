@@ -19,10 +19,13 @@ Let's brainstorm about what we want to add and see how we can fit it in that mak
 * Vanish: Allows the thief to immediately leave combat and sneak/hide. Cooldown based. Would be useful to flee from lower level mobs without TS and would allow a grouped thief to quickly/safely leave combat for another BS while grouped. Safer/faster than flee or disengage, disengage
 * Thieves currently have some limited ability to lower resistances via poison. Perhaps this could be expanded/made easier. Lower resistances to bone problems/drain/para for cleric afflictions, lower heat/cold for mages, lower slash for hitters.
 * An active skill to increase dodge. Cooldown based skill maybe lasts 5/10 mud minutes once every 2 mud hours or so.
+* Thief circle would be a skill where a thief in combat could jump behind the opponent and do a partial backstab.
+* Thief kick where a thief drops a heavy object and kicks it at the target in combat.  
 
 
 ## General gripes
 * pierce crits suck. I'm tempted to recommend something that increases crit rate for thieves that works differently monk/warr crit bonuses but it actually sucks to get crits as a thief sometimes because you can lose your weapon which negatively impacts your ability to fight more than the crit helps. Would like less "lose your weapon" pierce crits.
+* many higher level mobs were adjusted with a pierce resistance after 4.0 (I think).  Modifying this would make the class more attractive.
 
 
 <br><br>
