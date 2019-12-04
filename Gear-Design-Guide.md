@@ -16,7 +16,7 @@ Equipment can only have ONE of EACH type.
 
 ### Procs/Affects/Immunities
 * Procs/Affects: 5 stat points
-* Immunities: 1:1 ratio per point
+* Immunities: 1:2 ratio per point
 
 1 stat point is awarded for every 10 levels of the mob it’s pulled from.
 IE: A lvl 100 mob could load items that have [+10str] on each piece.
