@@ -1,12 +1,13 @@
 # TODO list
 
-## Project: BUGS
+## Project: BUGS and small features
 Prioritize these first if they are important
 
 * Crit EQ: This doesn't work as intended int hat it does nothing. The crit bonus on Aion's ego-trip buff does work so it shouldn't be hard to fix this
 * Thief repair may use too many moves compared to other repairs
 * Do advanced offense/defense have help files for all skills?
 * Test armor affect on brawling skills. Looks like it's implemented so that better armor makes it easier to get spun/stomped etc
+* add class to the (L)ist existing characters menu option
 
 ## Project: General balance
 How do we adjust the balance of things. Multiclass plays a big role here
