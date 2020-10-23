@@ -8,6 +8,7 @@ Prioritize these first if they are important
 * Do advanced offense/defense have help files for all skills?
 * Test armor affect on brawling skills. Looks like it's implemented so that better armor makes it easier to get spun/stomped etc
 * add class to the (L)ist existing characters menu option
+* Better who command that shows class, level, race and title
 
 ## Project: General balance
 How do we adjust the balance of things. Multiclass plays a big role here
