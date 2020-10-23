@@ -15,6 +15,10 @@ Prioritize these first if they are important
 How do we adjust the balance of things. Multiclass plays a big role here
 * Nerf sanctuary. Down from 50% on self 18% on others to about 35% overall. Maybe clerics get a bonus (regardless of who casts it)
 * Change all buffs to be consistent if cast on others. Make spellup simplified. This might be a nerf to some
+* make buffs a bit less annoying to keep up
+  * Maybe consolidate buffs - Armor, globe, shield could all give the same "affect" so you only need one.
+  * higher level multi buff spells. Maybe armor and bless in one prayer, maybe for the whole group with one cast.
+
 * Armor cap: there's a cap on armor that is super easy to hit. Probably need to reduce the overall affect of armor and allow greater amount to play a part
 * Nerf Kwave. This is too effective. Should reduce the lockout amount and to the victim and increase the lockout amount to the caster.
 * Possibly fix spell damage scaling. This might need to be tuned after we evaluate spell damage changes
