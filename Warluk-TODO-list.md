@@ -13,6 +13,7 @@ Prioritize these first if they are important
 
 ## Project: General balance
 How do we adjust the balance of things. Multiclass plays a big role here
+* Special attacks should have a better hit chance vs auto attacks and give characters a chance to hit high level mobs with specials
 * Nerf sanctuary. Down from 50% on self 18% on others to about 35% overall. Maybe clerics get a bonus (regardless of who casts it)
 * Change all buffs to be consistent if cast on others. Make spellup simplified. This might be a nerf to some
 * make buffs a bit less annoying to keep up
