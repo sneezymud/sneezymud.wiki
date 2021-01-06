@@ -7,7 +7,7 @@ Prioritize these first if they are important
 * Thief repair may use too many moves compared to other repairs
 * Do advanced offense/defense have help files for all skills?
 * Test armor affect on brawling skills. Looks like it's implemented so that better armor makes it easier to get spun/stomped etc
-* add class to the (L)ist existing characters menu option
+* ~add class to the (L)ist existing characters menu option~
 * Better who command that shows class, level, race and title
 * Is better att stat combat data possible?
 
@@ -39,10 +39,12 @@ Cleanup changes and improve usability based on feedback
 ## Project: Balance Stats
 Attempt to make the underused stats more impactful to the game.
 
-* Update spell crits to increase overall criticism rate range and rely on wisdom
+* ~restore skill difficulty so that focus is used~
+* ~Add int/wis damage modifier to spell casting~
+* ~Update spell crits to increase overall criticism rate range and rely on wisdom~
 * Agility: Make agi a bigger component of defense
   * possibly a universal (all beings) avoidance check (dodge) that is modified by Agility. Thieves can get a skill that increases it rather than be the only one with dodge
-* Perception: I got nothin
+* ~Perception: Understanding languages~
 * Wis/Int based way to make casting more efficient
   * lower spell cost or increase regen
 
