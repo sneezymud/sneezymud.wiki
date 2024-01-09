@@ -7,6 +7,10 @@ This is simply an optional way to develop against Sneezy's codebase, for those w
 
 - Install a Linux distro in WSL
   - The [Docker setup](https://github.com/sneezymud/sneezymud-docker/) that compiles the code and builds/publishes the Docker images is still using [Ubuntu Focal (20.04.6 LTS)](https://apps.microsoft.com/detail/9MTTCL66CPXJ?hl=en-us&gl=US) and therefore GCC-9.
+    - Can also install via PowerShell:
+      ```
+      wsl -d Ubuntu-20.04
+      ```
   - Because of this, Focal is the version the majority of people will want to develop on, as it'll guarantee the highest compatibility between their dev builds and the Docker builds.
 
 - A terminal app
