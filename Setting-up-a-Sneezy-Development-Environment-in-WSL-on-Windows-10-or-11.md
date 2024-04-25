@@ -149,6 +149,8 @@ This is simply an optional way to develop against Sneezy's codebase, for those w
 
     - Once compilation/linking is done you can start the game by typing `code/sneezy` from the root project folder. The game can safely be shut down via `ctrl-C` once running. (You can ignore all the LeakSanitizer reports that appear after shutting it down, unless you want to tackle fixing memory leaks)
 
+    - Connect to your local instance of the game via telnet or any MUD client (Mudlet, etc) at `localhost:7900` to test stuff out in-game. The first character created on a fresh instance is automatically made a level 60 immortal with all powers.
+
 9. Debugging
 
     - Being able to break during code execution, examine values, and step through line by line is invaluable for debugging. GDB is the standard C++ debugger in Linux and should've been installed as part of the earlier steps.
