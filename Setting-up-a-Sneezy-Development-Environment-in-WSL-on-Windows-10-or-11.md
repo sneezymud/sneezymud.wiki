@@ -37,6 +37,30 @@ This is simply an optional way to develop against Sneezy's codebase, for those w
     - scons is a Python-based build system used to compile Sneezy's code, and isn't included in build-essential
     - gdb is a C++ debugger that's invaluable for troubleshooting bugs
 
+    ### ⚠️ HEADS UP ⚠️ 
+
+    If you decided to use Ubuntu Jammy or higher (so version >= 22.xx), the default version of the gcc compiler installed will be v.10 or higher. When the game is compiled with gcc v.10+, for some reason the compiler decides it doesn't need the `crypt` library and you'll get a crash as soon as you try to input your password when logging into your game instance.
+
+    A couple ways to avoid this (any one will do):
+
+    1) Install gcc v.9 and use that version specifically to compile (see instructions below for examples of compiling with a specific version)
+       ```
+       sudo apt install gcc-9
+       ```
+
+    2) Force gcc v.10+ to include the `crypt` library by adding the following somewhere in the `code/SConstruct` file:
+       ```
+       env.Append(LINKFLAGS=['-Wl,--no-as-needed'])
+       ```
+    3) Install and compile with the clang compiler instead (again, see compilation instructions below):
+       ```
+       sudo apt install clang
+       ```
+
+    4) Start over completely using Ubuntu Focal instead
+
+    ### ⚠️ HEADS UP ⚠️ 
+
 3. Install newer Git
 
     - I do this separately because the version provided by Ubuntu is usually quite a ways behind the latest stable version
