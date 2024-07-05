@@ -37,7 +37,7 @@ This is simply an optional way to develop against Sneezy's codebase, for those w
     - scons is a Python-based build system used to compile Sneezy's code, and isn't included in build-essential
     - gdb is a C++ debugger that's invaluable for troubleshooting bugs
 
-    ### ⚠️ HEADS UP ⚠️ 
+    ⚠️ **HEADS UP** ⚠️ 
 
     If you decided to use Ubuntu Jammy or higher (so version >= 22.xx), the default version of the gcc compiler installed will be v.10 or higher. When the game is compiled with gcc v.10+, for some reason the compiler decides it doesn't need the `crypt` library and you'll get a crash as soon as you try to input your password when logging into your game instance.
 
@@ -59,7 +59,7 @@ This is simply an optional way to develop against Sneezy's codebase, for those w
 
     4) Start over completely using Ubuntu Focal instead
 
-    ### ⚠️ HEADS UP ⚠️ 
+    ⚠️ **HEADS UP** ⚠️ 
 
 3. Install newer Git
 
