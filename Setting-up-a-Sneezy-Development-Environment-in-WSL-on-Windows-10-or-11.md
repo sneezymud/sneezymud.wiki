@@ -22,6 +22,8 @@ This is simply an optional way to develop against Sneezy's codebase, for those w
 
 ## Step-by-step
 
+Start up your Ubuntu installation in WSL if it's not already running, then do the following:
+
 1. Update OS packages:
 
     ```
