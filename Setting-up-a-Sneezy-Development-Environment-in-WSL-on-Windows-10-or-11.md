@@ -108,12 +108,17 @@ Start up your Ubuntu installation in WSL if it's not already running, then do th
     - Confirm it's running:
 
       ```
-      $ sudo systemctl status mariadb
+      sudo systemctl status mariadb
+      ```
+      should result in:
+
+      ```
       ● mariadb.service - MariaDB 10.3.38 database server
       Loaded: loaded (/lib/systemd/system/mariadb.service; enabled; vendor preset: enabled)
       Active: active (running) since Mon 2024-01-08 17:49:21 MST; 3s ago
         ...
       ```
+
       - If you get an error about systemctl here, your version of Linux in WSL likely doesn't support systemd by default. Either install the newest version of Ubuntu Focal for WSL (as linked above) or follow the instructions [here](https://learn.microsoft.com/en-us/windows/wsl/systemd) to enable systemd
 
     - Create required databases:
