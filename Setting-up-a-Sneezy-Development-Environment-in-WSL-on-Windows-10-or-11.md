@@ -82,9 +82,11 @@ Start up your Ubuntu installation in WSL if it's not already running, then do th
     git config --global user.name "Your Name"
     git config --global user.email "email@example.com"
     git config --global core.autocrlf input
+    git config --global core.excludesfile ~/.gitignore_global && touch ~/.gitignore_global
     ```
-
+    - The user name and email are just to add identifying info to your commits
     - The autocrlf setting will prevent Windows from changing Linux LFs to Windows CRLFs and causing tons of changes to suddenly appear in your repo
+    - The excludesfile will allow you to add files to the repo without actually tracking them in git. Useful for things like user-specific settings files. Modify the .gitignore_global file created in your home folder by the `touch` command above to ignore something globally.
 
 5. Clone the repo
 
