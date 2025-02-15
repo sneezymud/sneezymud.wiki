@@ -129,7 +129,7 @@ Start up your Ubuntu installation in WSL if it's not already running, then do th
 
       - You can use `mysql` and `mariadb` interchangeably
 
-    - Create a database user for yourself and give it permissions:
+    - Create a database user for yourself and give it permissions **(making sure to replace \<username\> below with your actual Linux username)**:
 
       ```
       sudo mariadb -e "create user '<username>'@'localhost'; grant all on sneezy.* to '<username>'@'localhost'; grant all on immortal.* to '<username>'@'localhost';"
