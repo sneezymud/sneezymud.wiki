@@ -137,7 +137,7 @@ Start up your Ubuntu installation in WSL if it's not already running, then do th
 
         - Since this is purely a development database running only inside WSL a password isn't really necessary
 
-    - Seed the database (you should already be in the project root folder from the `git clone` stuff above, but double check)
+    - Seed the database (you should already be in the project root folder from the `git clone` stuff above, but double check) by pasting this entire block to the terminal and executing it:
 
       ```
       for db in immortal sneezy ; do
