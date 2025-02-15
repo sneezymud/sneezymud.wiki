@@ -17,7 +17,7 @@ This is simply an optional way to develop against Sneezy's codebase, for those w
 
   Can also install via command line:
     ```
-    wsl --install -d Ubuntu-20.04
+    wsl --install Ubuntu-20.04
     ```
 
 ## Step-by-step
