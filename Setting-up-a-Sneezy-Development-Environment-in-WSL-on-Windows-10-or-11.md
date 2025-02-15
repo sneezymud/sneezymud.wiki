@@ -2,6 +2,10 @@ This is simply an optional way to develop against Sneezy's codebase, for those w
 
 ## Requirements
 
+- A terminal app
+  - Though you CAN use the built-in Windows Command Prompt or PowerShell terminals, you'll have a much better time if you don't.
+  - I prefer the [new Windows Terminal](https://apps.microsoft.com/detail/9N0DX20HK701?hl=en-us&gl=US)
+
 - Ensure WSL is enabled and set up correctly in your Windows OS: <https://learn.microsoft.com/en-us/windows/wsl/install>
   - WSL 2 is the current and only version you should use. Should be the default at this point also.
 
@@ -12,10 +16,6 @@ This is simply an optional way to develop against Sneezy's codebase, for those w
       wsl -d Ubuntu-20.04
       ```
   - Because of this, Focal is the version the majority of people will want to develop on, as it'll guarantee the highest compatibility between their dev builds and the Docker builds.
-
-- A terminal app
-  - Though you CAN use the built-in Windows Command Prompt or PowerShell terminals, you'll have a much better time if you don't.
-  - I prefer the [new Windows Terminal](https://apps.microsoft.com/detail/9N0DX20HK701?hl=en-us&gl=US)
 
 ## Step-by-step
 
