@@ -159,6 +159,38 @@ Start up your Ubuntu installation in WSL if it's not already running, then do th
     - Other recommended VS Code extensions
       - [Official C/C++ Extension by Microsoft](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
       - While that's really all you need to get started, if you'd like better and faster code linting, you'll likely want to get the [Clangd](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd) extension set up, with a clangd server running inside your WSL. That's beyond the scope of this doc though.
+    - You'll definitely want to configure the project workspace in VS Code a bit by creating a new folder called `.vscode` in the project root, then adding the following files/contents to it:
+      - `c_cpp_properties.json`:
+
+        ```
+        {
+          "configurations": [
+            {
+              "cStandard": "c17",
+              "compilerArgs": ["-Wno-pragma-once-outside-header"],
+              "compilerPath": "/usr/bin/g++",
+              "cppStandard": "c++17",
+              "includePath": [
+                "${workspaceFolder}/code/code",
+                "${workspaceFolder}/code/code/**"
+              ],
+              "intelliSenseMode": "linux-gcc-x64",
+              "name": "Linux"
+            }
+          ],
+          "version": 4
+        }
+        ```
+
+      - `settings.json`:
+        
+        ```
+        {
+          "git.autoRepositoryDetection": "openEditors",
+          "git.detectSubmodules": false,
+          "git.ignoredRepositories": ["../code/libs/json"],
+        }
+        ```
 
 8. Compiling and Running
 
