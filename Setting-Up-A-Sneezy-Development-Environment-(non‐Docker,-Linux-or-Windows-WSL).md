@@ -198,7 +198,7 @@ Aside from the WSL extension, you'll want one of the following extensions to pro
     sudo apt install clangd
     ```
 
-  - Generate a `compilation_database.json` file in the root project folder
+  - Generate a `compile_commands.json` file in the root project folder
 
     Can be done via `scons` by adding the following somewhere below the `Environment()` call in the `code/SConstruct` file:
 
