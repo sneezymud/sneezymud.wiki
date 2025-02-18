@@ -116,7 +116,7 @@ Either way, when you've decided which repo you're cloning, do the following (rep
 
 ```bash
 mkdir -p ~/source/repos && cd ~/source/repos
-git clone https://github.com/<account>/sneezymud
+git clone https://github.com/<account>/sneezymud && cd sneezymud
 ```
 
 ### Set Up Dev Database
