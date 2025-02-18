@@ -216,11 +216,13 @@ Aside from the WSL extension, you'll want one of the following extensions to pro
     ```
 
   - Add a `.clangd` file to the root project folder. [Here's a link](https://gist.github.com/drewhershey/339137b2206abfff0750c1968f8085a2) to the config I've settled on after a lot of tweaking. However this might be overkill for most people, as it's geared around best practices and will produce a ton of warnings.
-    - Make sure to add the .clangd file to your global .gitignore:
 
-      ```bash
-      echo ".clangd" >> ~/.gitignore_global
-      ```
+  - Make sure to add the files to your global .gitignore:
+
+    ```bash
+    echo "compile_commands.json" >> ~/.gitignore_global
+    echo ".clangd" >> ~/.gitignore_global
+    ```
 
 ### Configure VS Code Workspace
 
