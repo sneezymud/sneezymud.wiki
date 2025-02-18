@@ -36,7 +36,7 @@ sudo apt update && sudo apt upgrade -y
 ### Install Development Packages
 
 ```bash
-sudo apt install build-essential libboost-all-dev libmariadb-dev mariadb-server scons gdb pkgconf
+sudo apt install build-essential libboost-all-dev libmariadb-dev mariadb-server scons gdb pkgconf libcurl4-openssl-dev
 ```
 
 - build-essential installs compilation tools like GCC
@@ -45,6 +45,7 @@ sudo apt install build-essential libboost-all-dev libmariadb-dev mariadb-server 
 - scons is a Python-based build system used to compile Sneezy's code, and isn't included in build-essential
 - gdb is a C++ debugger that's invaluable for troubleshooting bugs
 - pkgconf helps find packages like mariadb-server in other Linux distros, for people not using Ubuntu
+- C++ API for the standard Linux curl package
 
 ⚠️⚠️⚠️ WARNING ⚠️⚠️⚠️
 
