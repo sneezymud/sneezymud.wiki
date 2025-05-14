@@ -1,0 +1,1 @@
+Rationale: An Ego of Alts - Perfect blend of wit and truth - captures the self-centered nature of running multiple characters under one player's control. It's concise, accurate, and has that perfect early internet era snark that defined MUD culture. It works on multiple levels: psychological, social, and gaming. 
