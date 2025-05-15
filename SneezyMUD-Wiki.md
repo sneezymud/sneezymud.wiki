@@ -1,0 +1,1 @@
+A collection of useful info/tips related to the SneezyMUD codebase. Intended for things that don't belong in their own [dedicated issue](https://github.com/sneezymud/sneezymud/issues).
