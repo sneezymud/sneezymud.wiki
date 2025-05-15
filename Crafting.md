@@ -1,1 +1,0 @@
-We currently have repairing and whittling, but what if someone wants a plus-vis cudgel? They should be able to make one!
