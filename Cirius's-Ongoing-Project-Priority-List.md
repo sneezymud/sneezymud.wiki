@@ -1,12 +1,14 @@
 The various things I am or would like to work on, as time permits, ordered by what I feel is most urgent/important/interesting. Written down here primarily to keep myself organized/focused but also for visibility.
 
-## Modernize and improve the build process and enable C++20 features
+## Modernize and improve the build process and enable C++20 features  - **COMPLETE** ✅
 
-The SConstruct file in its current state contains a lot of unnecessary, not very useful, mildly buggy, or just poorly organized code. It needs a refactor to improve almost all aspects of it. I currently have a branch in progress and close to completion for this item.
+>The SConstruct file in its current state contains a lot of unnecessary, not very useful, mildly buggy, or just poorly organized code. It needs a refactor to improve almost all aspects of it. I currently have a branch in progress and close to completion for this item.
+>
+>Additionally, there are a lot of really useful features in C++20 that I'd like to be able to use, so updating the build to use that would be awesome (and should be easy).
+>
+>Update: Alternatively, I'm considering converting the project to use CMake instead of SCons, as CMake seems to be the modern standard for C++ build systems.
 
-Additionally, there are a lot of really useful features in C++20 that I'd like to be able to use, so updating the build to use that would be awesome (and should be easy).
-
-Update: Alternatively, I'm considering converting the project to use CMake instead of SCons, as CMake seems to be the modern standard for C++ build systems.
+This is done and merged - build system converted to CMake with C++20 support and many useful new features.
 
 ## Convert flat files (especially pfiles) in `lib/mutable` directory to database storage or text file format (JSON, YAML, etc)
 
@@ -71,3 +73,5 @@ We still haven't solved the automatic payment issue, unfortunately, due to OpenC
 I ended up doing a complete overhaul of the sneezymud-docker repo (currently only in [its own branch](https://github.com/sneezymud/sneezymud-docker/tree/overhaul-repo), not yet merged to master) that solves most of this headache by having Docker Compose use the Dockerfile in the main sneezymud repo to build the images for the `sneezy` container.
 
 I'm using this new branch to manage the containers on the live server and it's working very well so far. I might still consider merging the two repos eventually, but it's low priority now.
+
+Update: This has been officially merged to the main branch of the sneezymud-docker repo and is "in production".
