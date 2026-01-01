@@ -70,8 +70,10 @@ We still haven't solved the automatic payment issue, unfortunately, due to OpenC
 
 > Having a separate repo for our Docker builds/deployment causes extra work (for instance, having to simultaneously push/merge new branches in both repos for certain types of changes) and can be confusing to those without significant time spent learning how it all works. It'd be nice to have the build tools merged into the main code repo.
 
-I ended up doing a complete overhaul of the sneezymud-docker repo (currently only in [its own branch](https://github.com/sneezymud/sneezymud-docker/tree/overhaul-repo), not yet merged to master) that solves most of this headache by having Docker Compose use the Dockerfile in the main sneezymud repo to build the images for the `sneezy` container.
+---
 
-I'm using this new branch to manage the containers on the live server and it's working very well so far. I might still consider merging the two repos eventually, but it's low priority now.
+>I ended up doing a complete overhaul of the sneezymud-docker repo (currently only in [its own branch](https://github.com/sneezymud/sneezymud-docker/tree/overhaul-repo), not yet merged to master) that solves most of this headache by having Docker Compose use the Dockerfile in the main sneezymud repo to build the images for the `sneezy` container.
+>
+>I'm using this new branch to manage the containers on the live server and it's working very well so far. I might still consider merging the two repos eventually, but it's low priority now.
 
 Update: This has been officially merged to the main branch of the sneezymud-docker repo and is "in production".
