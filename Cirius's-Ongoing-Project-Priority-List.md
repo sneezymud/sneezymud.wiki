@@ -66,7 +66,7 @@ We've successfully migrated to a new server hosted by OVHCloud, gaining a notice
 
 We still haven't solved the automatic payment issue, unfortunately, due to OpenCollection struggling to find a way to provide virtual credit cards. This may be something we simply can't solve, but at least now with OpenCollective people can submit invoices for reimbursement easily and transparently.
 
-## Merge the sneezymud-docker repo into the main sneezymud repo - **CANCELLED** ❌
+## ~~Merge~~ Overhaul the sneezymud-docker repo ~~into the main sneezymud repo~~ - **COMPLETE** ✅
 
 > Having a separate repo for our Docker builds/deployment causes extra work (for instance, having to simultaneously push/merge new branches in both repos for certain types of changes) and can be confusing to those without significant time spent learning how it all works. It'd be nice to have the build tools merged into the main code repo.
 
@@ -76,4 +76,4 @@ We still haven't solved the automatic payment issue, unfortunately, due to OpenC
 >
 >I'm using this new branch to manage the containers on the live server and it's working very well so far. I might still consider merging the two repos eventually, but it's low priority now.
 
-Update: This has been officially merged to the main branch of the sneezymud-docker repo and is "in production".
+Update: The overhaul has been officially merged to the main branch of the sneezymud-docker repo and is "in production", with some useful new functionality added.
