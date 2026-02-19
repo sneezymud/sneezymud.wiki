@@ -43,7 +43,66 @@ This creates a natural economic loop: players buy items, the keeper earns gold, 
 
 ## Stock Caps
 
-Each item is capped at a maximum inventory count (default 10). Once the shop has 10 of a given item in stock, it won't produce more of that item until some are sold. This cap can be adjusted per-item or per-shop via the `shopownedratios` and `shopowned` tables, but there's no `low shop` command for that - it requires direct database access.
+Each item is capped at a maximum inventory count (default 10). Once the shop has 10 of a given item in stock, it won't produce more of that item until some are sold.
+
+This cap is controlled via the `setrates` command, which you use by whispering to the shopkeeper in-game. Immortals always have access to this command on any shop, whether player-owned or not.
+
+### Viewing current settings
+
+To see the shop-wide default max and profit margins:
+
+```
+whisper <keeper> info
+```
+
+To see all per-item, per-keyword, and per-player overrides:
+
+```
+whisper <keeper> setrates
+```
+
+### Setting the shop-wide default
+
+```
+whisper <keeper> setrates <profit_buy> <profit_sell> <max_num>
+```
+
+For example, `whisper shopkeeper setrates 1.1 0.9 20` sets the shop to mark up purchases by 10%, mark down sell-backs by 10%, and stock up to 20 of each item.
+
+Note: you must provide all three values every time. If you only want to change the stock cap, check the current profit values with `whisper <keeper> info` first and repeat them.
+
+### Per-item overrides
+
+Give the keeper an item, then reference it by keyword:
+
+```
+whisper <keeper> setrates <profit_buy> <profit_sell> <max_num> <item keyword>
+```
+
+This lets you set a different stock cap (and pricing) for specific items. For example, you might allow a shop to stock 50 arrows but only 5 bows.
+
+### Other override types
+
+By keyword pattern (matches item short descriptions):
+
+```
+whisper <keeper> setrates <profit_buy> <profit_sell> <max_num> match <keyword>
+```
+
+Per player:
+
+```
+whisper <keeper> setrates <profit_buy> <profit_sell> <max_num> player <name>
+```
+
+### Clearing overrides
+
+```
+whisper <keeper> setrates clear all
+whisper <keeper> setrates clear <item keyword>
+whisper <keeper> setrates clear match <keyword>
+whisper <keeper> setrates clear player <name>
+```
 
 ## What "Producing" Does Beyond Restocking
 
